@@ -1,0 +1,11 @@
+KSquared Supabase connection setup
+
+1. Open ios/KSquared/Supabase.swift
+2. Replace YOUR_SUPABASE_URL with your Supabase Project URL.
+3. Replace YOUR_SUPABASE_PUBLISHABLE_KEY with the Supabase Publishable/Anon key.
+4. Do NOT use the service-role/secret key.
+5. In Supabase SQL Editor, run the GRANT statements supplied in the chat.
+6. On a Mac, install XcodeGen if needed and run `cd ios && xcodegen generate`.
+7. Open ios/KSquared.xcodeproj in Xcode.
+8. Let Swift Package Manager resolve supabase-swift.
+9. Build and test with the two owner accounts.
